@@ -6,16 +6,16 @@ This is my entry for the make.fun bounty [Fortune in One Breath](https://make.fu
 
 ## The line
 
-> Put your phone down tonight; tomorrow is already saving you a seat.
+> The notification can wait. Your life cannot.
 
-One sentence, 67 characters long.
+One sentence, 44 characters long.
 
 ## Why this line works
 
-- It sounds like a fortune: a quiet promise about tomorrow, not a slogan.
-- It belongs to 2026: the phone in hand, the speed of the days, the pull of the screen.
-- It offers something instead of scolding: put the phone down and the future keeps a place for you.
-- The picture lingers after one reading: tomorrow, holding a seat for you.
+- It sounds like a fortune: a quiet command about what can wait and what cannot.
+- It belongs to 2026: the notification always buzzing, the life always waiting.
+- It offers something instead of scolding: put the buzzing aside and your life is still there.
+- The picture lingers after one reading: a notification that can wait, a life that cannot.
 
 ## Running it
 

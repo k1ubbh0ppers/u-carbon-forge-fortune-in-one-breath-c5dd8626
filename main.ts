@@ -6,13 +6,13 @@
 // 1 and 80 characters, hold more than blank space, and stay on one
 // line.
 //
-// The line itself is a gentle nudge: set the phone aside tonight,
-// because tomorrow has already kept a chair for you.
+// The line itself is a gentle nudge: the notification can wait,
+// because your life cannot.
 
 import * as fs from "node:fs";
 import * as path from "node:path";
 
-const LINE = "Put your phone down tonight; tomorrow is already saving you a seat.";
+const LINE = "The notification can wait. Your life cannot.";
 const MAX_CHARS = 80;
 const MIN_CHARS = 1;
 
